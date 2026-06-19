@@ -1,0 +1,237 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Space Landing</title>
+    <link rel="stylesheet" href="./style.css">
+</head>
+<body>
+    
+    <header class="header">
+
+        <div class="nav container">
+
+            <div class="logo">SpaceUI</div>
+
+            <nav class="nav-links">
+
+                <a href="#hero">Home</a>
+                <a href="#features">Features</a>
+                <a href="#about">About</a>
+                <a href="#pricing">Pricing</a>
+                <a href="#testimonials">Testimonials</a>
+
+            </nav>
+
+            <button class="btn nav-btn">Get Started</button>
+
+            <div class="burger">
+                <span></span>
+                <span></span>
+                <span></span>
+            </div>
+        </div>
+
+    </header>
+
+    <nav class="mobile-nav">
+        <a href="#hero">Home</a>
+        <a href="#features">Features</a>
+        <a href="#about">About</a>
+        <a href="#pricing">Pricing</a>
+        <a href="#testimonials">Testimonials</a>
+    </nav>
+
+    <section class="hero" id="hero">
+
+        <div class="hero-container">
+            <span class="hero-badge">New &#8212; AI-powered space exploration</span>
+            <h2>Explore the <span class="gradient-text">Universe</span></h2>
+
+            <p>Discover new worlds, navigate the stars, and unlock the future <br>
+                of space exploration with our advanced AI technology.</p>
+
+            <div class="buttons">
+                <button class="hero-btn">Get Started</button>
+                <button class="hero-btn hero-btn-outline">Learn More</button>
+            </div>
+
+        </div>
+
+        <div class="planet"></div>
+
+    </section>
+
+    <section class="features" id="features">
+        <h2 class="title">Features</h2>
+
+        <div class="features-cards">
+
+            <div class="features-card" data-reveal>
+                <div class="card-icon">
+                    <svg width="28" height="28" viewBox="0 0 24 24" fill="none">
+                        <circle cx="12" cy="12" r="10" stroke="#7C3AED" stroke-width="1.5"/>
+                        <polygon points="12,5 13.5,11.5 12,19 10.5,11.5" fill="#7C3AED"/>
+                        <polygon points="5,12 11.5,10.5 19,12 11.5,13.5" fill="#22D3EE"/>
+                    </svg>
+                </div>
+                <h2>Smart Navigation</h2>
+                <p>Our AI calculates the most efficient routes across galaxies in real time.</p>
+            </div>
+
+            <div class="features-card" data-reveal data-delay="150">
+                <div class="card-icon">
+                    <svg width="28" height="28" viewBox="0 0 24 24" fill="none">
+                        <path d="M2 12s3-7 10-7 10 7 10 7-3 7-10 7-10-7-10-7z" stroke="#7C3AED" stroke-width="1.5"/>
+                        <circle cx="12" cy="12" r="3" fill="#22D3EE"/>
+                        <circle cx="12" cy="12" r="1.2" fill="#7C3AED"/>
+                    </svg>
+                </div>
+                <h2>Deep Space Insights</h2>
+                <p>Analyze cosmic data and uncover hidden patterns beyond human perception.</p>
+            </div>
+
+            <div class="features-card" data-reveal data-delay="300">
+                <div class="card-icon">
+                    <svg width="28" height="28" viewBox="0 0 24 24" fill="none">
+                        <path d="M12 2C9 5 7 9 7 13l5 9 5-9c0-4-2-8-5-11z" stroke="#7C3AED" stroke-width="1.5"/>
+                        <circle cx="12" cy="11" r="2" fill="#22D3EE"/>
+                        <path d="M9 19l-2 2M15 19l2 2" stroke="#7C3AED" stroke-width="1.5" stroke-linecap="round"/>
+                    </svg>
+                </div>
+                <h2>Fast Deployment</h2>
+                <p>Launch missions instantly with optimized systems and minimal setup.</p>
+            </div>
+
+        </div>
+
+    </section>
+
+    <section class="about" id="about">
+
+        <div class="about-container">
+
+            <h2>Why Explore With Us</h2>
+
+            <p>
+                We combine cutting-edge artificial intelligence with advanced space technology to create a seamless exploration experience. Our platform is designed for speed, precision, and discovery.
+                Whether you're navigating unknown galaxies or analyzing complex data, we provide the tools you need to explore without limits.
+            </p>
+
+        </div>
+
+    </section>
+
+    <section class="pricing" id="pricing">
+        <h2 class="title">Pricing</h2>
+
+        <div class="price-cards">
+
+            <div class="price-card" data-reveal>
+                <h2>Basic</h2>
+                <div class="price-amount">Free</div>
+                <ul class="price-features">
+                    <li>Basic navigation</li>
+                    <li>Limited analytics</li>
+                    <li>Community access</li>
+                </ul>
+                <button class="price-btn">Start Free</button>
+            </div>
+
+            <div class="price-card price-card-popular" data-reveal data-delay="150">
+                <div class="popular-badge">Most Popular</div>
+                <h2>Pro</h2>
+                <div class="price-amount">$19<span>/mo</span></div>
+                <ul class="price-features">
+                    <li>Advanced navigation</li>
+                    <li>Full analytics</li>
+                    <li>Priority access</li>
+                </ul>
+                <button class="price-btn">Get Pro</button>
+            </div>
+
+            <div class="price-card" data-reveal data-delay="300">
+                <h2>Premium</h2>
+                <div class="price-amount">$49<span>/mo</span></div>
+                <ul class="price-features">
+                    <li>All Pro features</li>
+                    <li>Unlimited missions</li>
+                    <li>AI-powered insights</li>
+                </ul>
+                <button class="price-btn">Go Premium</button>
+            </div>
+
+        </div>
+
+    </section>
+
+    <section class="testimonials" id="testimonials">
+        <h2 class="title">Testimonials</h2>
+
+        <div class="testimonials-container">
+
+            <div class=”testimonials-card” data-reveal>
+                <div class=”stars”>&#9733;&#9733;&#9733;&#9733;&#9733;</div>
+                <h3>Alex Carter</h3>
+                <p>”This platform completely changed how we approach space exploration. It's fast, intuitive, and incredibly powerful.”</p>
+            </div>
+
+            <div class=”testimonials-card” data-reveal data-delay=”150”>
+                <div class=”stars”>&#9733;&#9733;&#9733;&#9733;&#9733;</div>
+                <h3>Sophie Lee</h3>
+                <p>”The AI insights are mind-blowing. We discovered patterns we never thought possible.”</p>
+            </div>
+
+            <div class=”testimonials-card” data-reveal data-delay=”300”>
+                <div class=”stars”>&#9733;&#9733;&#9733;&#9733;&#9733;</div>
+                <h3>Jimmy Butler</h3>
+                <p>”The SpaceUI platform is an amazing product in 2026. Simply the best exploration tool in the market.”</p>
+            </div>
+
+        </div>
+
+    </section>
+
+    <footer class="footer" id="footer">
+        <div class="footer-container container">
+
+            <div class="footer-brand">
+                <div class="logo">SpaceUI</div>
+                <p>Explore the universe with cutting-edge AI technology and advanced space navigation tools.</p>
+                <p class="footer-copy">&#169; 2026 SpaceUI. All rights reserved.</p>
+            </div>
+
+            <div class="footer-links">
+                <h4>Product</h4>
+                <ul>
+                    <li><a href="#features">Features</a></li>
+                    <li><a href="#pricing">Pricing</a></li>
+                    <li><a href="#about">About</a></li>
+                </ul>
+            </div>
+
+            <div class="footer-links">
+                <h4>Company</h4>
+                <ul>
+                    <li><a href="#">Blog</a></li>
+                    <li><a href="#">Careers</a></li>
+                    <li><a href="#">Contact</a></li>
+                </ul>
+            </div>
+
+            <div class="footer-links">
+                <h4>Connect</h4>
+                <ul>
+                    <li><a href="#">Twitter / X</a></li>
+                    <li><a href="#">GitHub</a></li>
+                    <li><a href="#">Discord</a></li>
+                </ul>
+            </div>
+
+        </div>
+    </footer>
+
+    <script src="./script.js"></script>
+</body>
+</html>
